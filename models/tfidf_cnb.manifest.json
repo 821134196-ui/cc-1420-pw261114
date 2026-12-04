@@ -1,0 +1,14 @@
+{
+  "model": "tfidf_cnb",
+  "trained_rule_version": 1,
+  "trained_rule_content_hash": "ddc6946698735f29",
+  "n_features": 4096,
+  "classes": [
+    "comp.graphics",
+    "rec.sport.baseball",
+    "sci.space",
+    "talk.politics.misc"
+  ],
+  "artifact": "tfidf_cnb.pkl",
+  "accuracy": 0.8034188034188035
+}

@@ -1,0 +1,14 @@
+{
+  "model": "scaled_logreg",
+  "trained_rule_version": 1,
+  "trained_rule_content_hash": "ddc6946698735f29",
+  "n_features": 4096,
+  "classes": [
+    "comp.graphics",
+    "rec.sport.baseball",
+    "sci.space",
+    "talk.politics.misc"
+  ],
+  "artifact": "scaled_logreg.pkl",
+  "accuracy": 0.6752136752136753
+}

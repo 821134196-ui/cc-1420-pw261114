@@ -1,0 +1,170 @@
+{
+  "experiment": {
+    "n_per_model": 24,
+    "inter_arrival_s": 0.12,
+    "prefetch_frac": 0.5,
+    "n_prefetch": 12,
+    "mp_context": "fork"
+  },
+  "rule": {
+    "version": 1,
+    "content_hash": "ddc6946698735f29"
+  },
+  "cold_starts_scheduled": {
+    "scaled_logreg": 1.2231381860470851,
+    "tfidf_cnb": 1.8525532558350462
+  },
+  "inprocess": {
+    "backend": "inprocess",
+    "n_requests": 48,
+    "n_done": 48,
+    "n_cancelled": 0,
+    "cache_sources": {
+      "hit": 35,
+      "compute": 12,
+      "shared-wait": 1
+    },
+    "cache_backend_stats": {
+      "hits": 35,
+      "shared_waits": 1,
+      "computes": 24,
+      "rejected_stale": 0,
+      "orphan_completions": 23,
+      "wait_seconds": 0.0006780545227229595,
+      "compute_seconds": 0.009736821288242936,
+      "bytes_served": 0
+    },
+    "latency_s": {
+      "mean": 0.5442,
+      "p50": 0.3381,
+      "p90": 1.5047,
+      "max": 1.8636,
+      "sum": 26.1228
+    },
+    "cache_wait_s": {
+      "mean": 0.000101,
+      "sum": 0.004838
+    },
+    "cache_compute_s": {
+      "sum": 0.003909
+    },
+    "cold_queue_s": {
+      "mean": 0.5364,
+      "max": 1.8611
+    },
+    "memory": {
+      "samples": 55,
+      "steady_rss_kb": 201224,
+      "peak_rss_kb": 201224,
+      "steady_pss_kb": 199115,
+      "peak_pss_kb": 199115,
+      "steady_private_kb": 198768,
+      "per_process": {
+        "1857": {
+          "rss_kb": 201224,
+          "pss_kb": 199115,
+          "private_kb": 198768
+        }
+      }
+    },
+    "shared_cache_bytes": 393216,
+    "cold_events": [
+      {
+        "model": "scaled_logreg",
+        "scheduled_s": 1.2231381860470851,
+        "actual_s": 1.5251390209887177,
+        "ready_at": 1.5258534690365195
+      },
+      {
+        "model": "tfidf_cnb",
+        "scheduled_s": 1.8525532558350462,
+        "actual_s": 1.86353719397448,
+        "ready_at": 1.8653944961261004
+      }
+    ]
+  },
+  "subprocess_disk": {
+    "backend": "subprocess-disk",
+    "n_requests": 48,
+    "n_done": 48,
+    "n_cancelled": 0,
+    "cache_sources": {
+      "hit": 28,
+      "compute": 12,
+      "shared-wait": 8
+    },
+    "cache_backend_stats": {
+      "hits": 0,
+      "shared_waits": 0,
+      "computes": 12,
+      "rejected_stale": 0,
+      "orphan_completions": 0,
+      "wait_seconds": 0.0,
+      "compute_seconds": 0.3081501692067832,
+      "bytes_served": 0
+    },
+    "latency_s": {
+      "mean": 0.6622,
+      "p50": 0.6329,
+      "p90": 1.4222,
+      "max": 1.8511,
+      "sum": 31.7875
+    },
+    "cache_wait_s": {
+      "mean": 0.011077,
+      "sum": 0.531691
+    },
+    "cache_compute_s": {
+      "sum": 0.122213
+    },
+    "cold_queue_s": {
+      "mean": 0.455,
+      "max": 1.8477
+    },
+    "memory": {
+      "samples": 53,
+      "steady_rss_kb": 545440,
+      "peak_rss_kb": 545440,
+      "steady_pss_kb": 216564,
+      "peak_pss_kb": 216564,
+      "steady_private_kb": 51588,
+      "per_process": {
+        "1857": {
+          "rss_kb": 201404,
+          "pss_kb": 91306,
+          "private_kb": 36156
+        },
+        "1892": {
+          "rss_kb": 171828,
+          "pss_kb": 62274,
+          "private_kb": 7136
+        },
+        "1893": {
+          "rss_kb": 172208,
+          "pss_kb": 62984,
+          "private_kb": 8296
+        }
+      }
+    },
+    "shared_cache_bytes": 401856,
+    "cold_events": [
+      {
+        "model": "scaled_logreg",
+        "scheduled_s": 1.2231381860470851,
+        "actual_s": 1.2287212731316686,
+        "ready_at": 1.2362610381096601
+      },
+      {
+        "model": "tfidf_cnb",
+        "scheduled_s": 1.8525532558350462,
+        "actual_s": 1.859054819913581,
+        "ready_at": 1.871321852086112
+      }
+    ]
+  },
+  "parity": {
+    "compared": 48,
+    "mismatches": 0,
+    "all_equal": true
+  }
+}

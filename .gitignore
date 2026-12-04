@@ -5,6 +5,9 @@
 node_modules/
 .venv/
 __pycache__/
+.pytest_cache/
+# 下载的语料视为不可信输入，不入库（代码内置离线合成兜底）
+data/
 .claude/
 .cc-workbench/
 .next/

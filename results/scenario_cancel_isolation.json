@@ -1,0 +1,9 @@
+{
+  "scenario": "cancel_isolation",
+  "result": "PASS",
+  "checks": [
+    "全员取消后写者完成并保留结果(orphan completion)",
+    "落盘等待者取消不删除/破坏写者产物",
+    "模型A冷启中模型B取消，A就绪后仍命中公共数据且预测与基线一致"
+  ]
+}
